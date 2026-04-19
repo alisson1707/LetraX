@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adivinhar Palavra</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+  <h1>Adivinhar a Palavra Pensada</h1>
+  <p class="subtitle">
+    Pense em uma palavra de 4 letras. Para cada letra, selecione o grupo.
+  </p>
+
+  <!-- GRUPOS -->
+  <div class="card">
+    <div class="card-title">Grupos do alfabeto</div>
+
+    <div class="grupos-grid">
+      <div class="grupo g1">GRUPO 1<br><span>A B C D E</span></div>
+      <div class="grupo g2">GRUPO 2<br><span>F G H I J</span></div>
+      <div class="grupo g3">GRUPO 3<br><span>K L M N O</span></div>
+      <div class="grupo g4">GRUPO 4<br><span>P Q R S T</span></div>
+      <div class="grupo g5">GRUPO 5<br><span>U V W X Y</span></div>
+      <div class="grupo g6">GRUPO 6<br><span>Z</span></div>
+    </div>
+  </div>
+
+  <!-- SELEÇÃO -->
+  <div class="card">
+    <div class="card-title">Selecione o grupo de cada letra</div>
+    <div id="letras-section" class="letras-section"></div>
+  </div>
+
+  <div id="result-box"></div>
+
+  <button id="btn-adivinhar" class="btn-main">Adivinhar a palavra</button>
+  <button id="btn-reiniciar" class="btn-reset">↺ Reiniciar</button>
+
+ <div id="info-bar" class="info-bar"></div>
+</div>
+
+<script type="module" src="./main.ts"></script>
+</body>
+</html>
